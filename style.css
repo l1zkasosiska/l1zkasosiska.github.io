@@ -1,3 +1,12 @@
 body{background-color: aqua;}
 h1{background-color: blue; color: red; text-align: center;}
-
+h2{color: darkblue;}
+p {
+    font-size: 18px
+}
+img {
+    border-radius: 10px;
+}
+a {
+    color: blue;
+}
